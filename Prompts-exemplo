@@ -1,0 +1,137 @@
+Keystone.homes
+Build a premium, fully interactive real estate web application called Keystone.homes, focused on buying and renting properties in São Paulo, Brazil.
+The application should look and feel like a sophisticated combination of Zillow, Airbnb and a luxury real estate platform.
+Language and localization (mandatory):
+The entire application must be written in Brazilian Portuguese (pt-BR).
+All menus, buttons, headings, search fields, filters, property descriptions, tooltips, notifications, error messages and dialogs must be in Brazilian Portuguese.
+Do not display any English text in the user interface, except for the Keystone.homes brand name.
+Use Brazilian currency formatting (R$ 1.250.000,00), metric units (m²) and Brazilian date formatting (DD/MM/YYYY).
+Visual design:
+Elegant dark mode with deep navy blue backgrounds, subtle borders and golden accents.
+Sophisticated serif typography for prices and headings, combined with modern sans-serif typography.
+High-quality, photorealistic images of Brazilian houses, apartments and luxury penthouses.
+Smooth animations, refined micro-interactions and polished transitions.
+A clean, premium interface without excessive visual clutter.
+Main interface:
+A top navigation bar with the Keystone logo, address search, filters, favorites and user profile.
+A scrollable property listing panel occupying approximately 35% of the screen.
+A large interactive map of São Paulo occupying the remaining 65%.
+Real streets, avenues, neighborhoods, parks and geographic features using Leaflet and OpenStreetMap or another compatible mapping provider.
+Property listings:
+Include at least 30 diverse demonstration properties located at real, geocodable addresses across São Paulo, including neighborhoods such as Mooca, Tatuapé, Vila Mariana, Pinheiros, Jardins, Itaim Bibi, Higienópolis, Morumbi, Perdizes and Vila Madalena.
+Each property card must display:
+Property photograph
+Price in Brazilian reais (R$)
+Property name
+Street address and neighborhood
+Number of bedrooms, bathrooms and parking spaces
+Total area in square meters
+Favorite button
+Use realistic simulated property prices and descriptions. Clearly identify these listings as demonstration data rather than actual properties available for sale.
+Interactive map:
+Display each property as a floating price marker at its corresponding geographic location.
+Use cream-colored markers by default and golden markers for selected properties.
+Clicking a marker highlights the corresponding property in the sidebar.
+Clicking a property card centers the map on its location.
+Selected markers open a floating preview containing a large photograph, price, property details and an "Agendar visita" button.
+Support zooming, dragging and searching within the visible map area.
+Automatically update listings when the user navigates around the map.
+Search and filters:
+Search by street, address or neighborhood.
+Buy or rent.
+Minimum and maximum price.
+Number of bedrooms and bathrooms.
+Property type.
+Minimum area.
+Parking spaces.
+Sort by price, newest listings or area.
+Update the map and listing results instantly whenever filters change.
+Additional functionality:
+Detailed property pages with photo galleries.
+Save favorite properties using local storage.
+Compare selected properties.
+Simulated property viewing appointment with an interactive calendar.
+Optional map layers showing nearby subway stations, parks, schools and hospitals.
+Fully responsive desktop and mobile layouts.
+Build the application using React, with reusable components and functional interactions.
+Do not create a static mockup. Build a genuinely functional, interactive application with a real geographic map and a visually stunning, production-quality interface. Make sure every button, filter and interaction works.
+Remember: the entire user experience must be in Brazilian Portuguese (pt-BR), with real São Paulo addresses and geographic locations.
+
+
+
+Morrow café
+Build a premium, fully interactive mobile-first coffee shop ordering application called **Morrow**.
+The application should feel like a high-end specialty coffee shop, combining elegant editorial design, beautiful food photography and a seamless ordering experience.
+**Language and localization:**
+- The entire application must be in Brazilian Portuguese (pt-BR).
+- All buttons, menus, product descriptions, notifications and checkout screens must be in Brazilian Portuguese.
+- Use Brazilian currency (R$) and realistic local prices.
+**Visual identity:**
+- Warm ivory and cream backgrounds.
+- Dark espresso brown typography.
+- Terracotta orange accents for interactive elements.
+- Elegant serif typography for headings, inspired by luxury lifestyle magazines.
+- Modern sans-serif typography for product information.
+- Large, photorealistic food and beverage photography with warm natural sunlight, soft shadows and beige backgrounds.
+- Rounded cards, generous whitespace and subtle shadows.
+- Smooth animations, refined transitions and delightful micro-interactions.
+- Avoid generic templates. The application must have a distinctive, sophisticated visual identity.
+**Home screen:**
+- Elegant Morrow wordmark in italic serif typography.
+- Shopping bag icon in the upper-right corner.
+- Location indicator: "Mooca, São Paulo · Retirada em 6 min".
+- Personalized greeting: "Bom dia, Marina.", with the customer's name in italic terracotta typography.
+- Horizontally arranged category filters: "Todos", "Cafés", "Matcha", "Padaria" and "Doces".
+- A beautiful two-column product grid.
+- Each product card must include a large photograph, product name, price and circular orange add-to-cart button.
+**Menu:**
+Create at least 16 products with individual, high-quality photographs, including:
+- Latte gelado com leite de aveia — R$ 19,90
+- Matcha Cloud — R$ 24,90
+- Croissant de manteiga — R$ 14,90
+- Cold Brew de laranja — R$ 18,90
+- Cappuccino artesanal — R$ 16,90
+- Espresso duplo — R$ 9,90
+- Mocha de chocolate — R$ 21,90
+- Cinnamon Roll — R$ 17,90
+- Pão de queijo artesanal — R$ 8,90
+- Croissant de amêndoas — R$ 22,90
+- Tostada de avocado — R$ 29,90
+- Cookie de chocolate — R$ 12,90
+**Product customization:**
+When tapping a product, open an animated bottom sheet containing:
+- Large product photograph.
+- Detailed description.
+- Size selection.
+- Hot or iced options when applicable.
+- Milk alternatives.
+- Sugar preferences.
+- Extra ingredients.
+- Quantity selector.
+- Dynamically updated price.
+- "Adicionar ao pedido" button.
+**Shopping cart:**
+- Display a floating dark brown shopping cart bar at the bottom of the screen whenever products are added.
+- Show the number of items, product thumbnails and total price.
+- Include a smooth animation when adding an item.
+- Allow customers to edit quantities, remove products and review customizations.
+- Automatically calculate the order total.
+**Checkout experience:**
+- Choose between pickup and delivery.
+- Select pickup time or enter a delivery address.
+- Support simulated payment methods: Pix, credit card and debit card.
+- Display an order summary and confirmation.
+- Create an animated order tracking screen with the following stages: "Pedido recebido", "Em preparo", "Pronto para retirada" and "Concluído".
+**Additional features:**
+- Favorites.
+- Order history.
+- Loyalty program with animated reward progress.
+- Personalized product recommendations.
+- Dynamic greeting based on the time of day.
+- Seasonal menu and special offers.
+- Persistent shopping cart using local storage.
+**Technical requirements:**
+Build the application using React and modern CSS. Make it fully responsive, with special attention to the mobile experience. It should also be installable as a Progressive Web App (PWA).
+Generate or use high-quality, consistent product photography. Do not use emojis, generic illustrations or placeholder boxes as substitutes for food photographs.
+Every button, category, customization option and checkout interaction must work. Payments and order tracking should operate in demonstration mode without requiring external services.
+Do not build a static mockup. Build a polished, genuinely functional application that feels like a real premium coffee shop app ready to impress customers.
