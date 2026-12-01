@@ -1,0 +1,38 @@
+▶ Versão Antigravity + Google Flow (100% grátis):    • Antigravity + Google Flow = Filmes LONGOS ...  
+▶ Versão Codex (ChatGPT) + Google Flow:    • ChatGPT Codex + Google Flow = Filmes LONGO...  
+
+Fiz filmes no Google Flow sem tocar no Flow. Quem fez tudo foi o Claude, a partir de uma única prompt: criou a personagem, gerou os clips uns atrás dos outros, gravou a narração e montou o filme. A personagem é a mesma do primeiro ao último clip, e o filme pode ter o tamanho que quiseres. Dá com a conta free (50 créditos por dia) e com uma conta paga.
+
+O que precisas (tudo grátis):
+• O MCP do Google Flow (a ligação que deixa o Claude mexer no Flow): https://github.com/GTAI-1/flow-mcp
+• A master prompt que usei nestes filmes: https://drive.google.com/file/d/1BuB0...
+
+Como instalar:
+1. Copia o link do GitHub e cola no Claude.
+2. Escreve: "instala este MCP e segue as best practices". O Claude instala tudo, tu só aprovas.
+3. Abre o Google Flow, cria um projeto novo e cola a master prompt no Claude.
+4. Escolhe uma das 5 ideias (ou escreve a tua), diz a duração e escreve "avança".
+5. Conta free: quando os créditos acabam, no dia seguinte escreves "continua o filme" no mesmo chat.
+
+Neste vídeo:
+• Nortada: um super-herói de hoverboard da Graça ao Tejo, 1 minuto em live action
+• Basalto: o Claude apanha o próprio erro e corta o clip antes de montar
+• A Padaria da Meia-Noite: feita só com a conta free
+• As regras de continuidade da master prompt (último frame, uma ação por clip, a mesma luz)
+
+Capítulos:
+0:00 Filmes no Flow sem tocar no Flow
+0:49 O problema dos clips soltos
+1:20 A master prompt
+1:42 Como se usa
+1:55 Escolher uma ideia ou escrever a tua
+2:39 A história e o "avança"
+3:06 O Claude a trabalhar no Flow
+3:33 Nortada, o filme completo
+4:47 O Claude corrige-se sozinho
+5:03 Narração e montagem
+5:29 Conta free: 50 créditos por dia
+6:20 Continua o filme
+7:17 Como instalar
+7:44 O caminho todo, em 4 passos
+7:59 E com o Antigravity?
